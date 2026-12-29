@@ -1,4 +1,4 @@
-# Flipkart – Week 1 Baseline
+Flipkart-GRiD-Week 1 Baseline
 
 ## Objective
 Complete basic Python setup and programming.
